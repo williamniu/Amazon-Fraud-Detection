@@ -1,0 +1,43 @@
+# Amazon Fraud Detection Project Requirements
+# Python 3.7+ compatible
+
+# Apache Spark & PySpark
+pyspark>=3.0.0,<4.0.0
+
+# Data Processing & Analysis
+pandas>=1.1.0
+numpy>=1.19.0
+
+# Machine Learning & NLP
+scikit-learn>=0.24.0
+
+# Visualization
+matplotlib>=3.2.0
+seaborn>=0.11.0
+
+# Jupyter & Interactive Tools
+jupyter>=1.0.0
+ipython>=7.0.0
+ipykernel>=6.0.0
+ipywidgets>=7.6.0
+
+# Google Cloud Storage (for GCS data access)
+google-cloud-storage>=1.40.0
+google-auth>=1.25.0
+google-auth-oauthlib>=0.4.4
+google-auth-httplib2>=0.1.0
+
+# Utilities
+python-dotenv>=0.19.0
+tqdm>=4.50.0
+
+# Development & Testing (optional)
+pytest>=6.0.0
+pytest-spark>=0.6.0
+black>=21.0
+flake8>=3.9.0
+mypy>=0.900
+
+# Documentation (optional)
+sphinx>=4.0.0
+sphinx-rtd-theme>=0.5.0

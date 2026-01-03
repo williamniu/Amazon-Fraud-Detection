@@ -1,0 +1,22 @@
+"""
+__init__.py for config module
+"""
+from .settings import (
+    SPARK_APP_NAME,
+    DATA_CONFIG,
+    CLEANING_CONFIG,
+    ANALYSIS_CONFIG,
+    VISUALIZATION_CONFIG,
+    TIME_PERIODS,
+    PERFORMANCE_CONFIG,
+)
+
+__all__ = [
+    "SPARK_APP_NAME",
+    "DATA_CONFIG",
+    "CLEANING_CONFIG",
+    "ANALYSIS_CONFIG",
+    "VISUALIZATION_CONFIG",
+    "TIME_PERIODS",
+    "PERFORMANCE_CONFIG",
+]
